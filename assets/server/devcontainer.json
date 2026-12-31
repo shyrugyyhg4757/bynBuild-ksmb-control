@@ -1,0 +1,7 @@
+{
+  "name": "KSMB Server",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "forwardPorts": [25565, 19132],
+  "postCreateCommand": "sudo apt-get update; sudo apt-get install -y jq curl",
+  "postStartCommand": "setsid nohup bash run.sh > run.log 2>&1 < /dev/null & sleep 10"
+}
